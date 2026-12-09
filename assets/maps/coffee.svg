@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1034 396" role="img" aria-label="Abstract terrain and agricultural plot illustration, not actual geographic data">
+<rect width="1034" height="396" fill="#d5d9b4"/>
+<path d="M0 0H1034V114L894 151 804 86 712 147 585 88 476 150 350 82 208 128 0 83Z" fill="#729373"/>
+<path d="M0 212 133 150 278 179 360 115 474 172 612 125 731 208 864 155 1034 200V396H0Z" fill="#557a59"/>
+<path d="M0 304 159 240 276 272 391 208 535 274 677 209 806 283 943 228 1034 252V396H0Z" fill="#315d49"/>
+<g fill="none" stroke="#e8e9d5" stroke-width="2" opacity=".85">
+<path d="M0 50 Q170 5 320 87T630 60 1034 66"/><path d="M0 73 Q170 28 320 110T630 83 1034 89"/><path d="M0 125 Q150 65 300 129T600 111 1034 139"/><path d="M0 155 Q150 95 300 159T600 141 1034 169"/><path d="M0 212 Q150 161 300 214T600 196 1034 226"/><path d="M0 244 Q150 193 300 246T600 228 1034 258"/><path d="M0 321 Q150 268 300 321T600 303 1034 333"/><path d="M0 347 Q150 294 300 347T600 329 1034 359"/>
+</g>
+<g fill="#d9b16a" stroke="#f3ecd6" stroke-width="3">
+<path d="m158 163 70-25 67 25-14 57-85 12Z"/><path d="m387 117 53-30 77 44-20 55-72-15Z"/><path d="m643 184 77-37 63 33-14 68-79 1Z"/><path d="m823 244 66-34 68 40-22 61-79-9Z"/><path d="m441 272 69-22 53 41-32 54-76-15Z"/>
+</g><g fill="#f9f0d6" stroke="#244936" stroke-width="3"><circle cx="225" cy="186" r="7"/><circle cx="459" cy="140" r="7"/><circle cx="713" cy="201" r="7"/><circle cx="887" cy="266" r="7"/><circle cx="499" cy="300" r="7"/></g>
+</svg>

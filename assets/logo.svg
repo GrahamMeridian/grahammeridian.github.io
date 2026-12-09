@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Graham Meridian globe monogram">
+  <g fill="none" stroke="#222522" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="48" cy="48" r="42" stroke-width="3.4"/>
+    <path d="M48 6C36 15 31 22 29 31M48 6C60 15 65 22 67 31M48 90C36 81 31 74 29 65M48 90C60 81 65 74 67 65" stroke-width="2.1"/>
+    <path d="M18 19Q48 37 78 19M18 77Q48 59 78 77" stroke-width="2.1"/>
+    <path d="M7 48H16M80 48H89" stroke-width="2"/>
+    <path d="M42 39H30Q24 39 24 46V53Q24 60 30 60H42V50H35M51 60V39L62 51L73 39V60" stroke-width="4.2"/>
+  </g>
+</svg>

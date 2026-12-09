@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Graham Meridian topographic monogram">
+  <g fill="none" stroke="#222522" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="7" y="7" width="82" height="82" stroke-width="3.1"/>
+    <path d="M8 36Q18 14 34 15Q52 16 63 8M8 48Q21 21 39 24Q61 29 76 8M8 60Q22 36 40 34Q67 36 89 17M8 75Q23 49 38 47M72 42Q82 35 89 27M15 89Q28 68 43 67M76 64Q86 57 89 49M40 89Q65 79 89 80" stroke-width="1.75"/>
+    <path d="M25 39H75V68H25Z" fill="#fcfcfa" stroke="none"/>
+    <path d="M46 45H35Q29 45 29 51V57Q29 63 35 63H46V54H40M53 63V45L62 55L72 45V63" stroke-width="4.1"/>
+    <path d="M81 16V29M74.5 22.5H87.5" stroke-width="2.1"/>
+  </g>
+</svg>
