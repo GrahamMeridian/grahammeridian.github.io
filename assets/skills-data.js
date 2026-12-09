@@ -9,6 +9,36 @@ window.GrahamProjectSkills = [
     "title": "Coffee Sustainability & Farmer Livelihoods",
     "skills": [
       {
+        "name": "Excel",
+        "status": "applied",
+        "application": "Built the sustainability framework workbook and organized the research source register"
+      },
+      {
+        "name": "Structured data design",
+        "status": "applied",
+        "application": "Organized the indicator framework across six assessment dimensions"
+      },
+      {
+        "name": "Sustainability indicator development",
+        "status": "applied",
+        "application": "Defined 50 preliminary assessment indicators"
+      },
+      {
+        "name": "Technical documentation",
+        "status": "applied",
+        "application": "Documented scope, objectives, methods and limitations in the charter and README"
+      },
+      {
+        "name": "Git",
+        "status": "applied",
+        "application": "Initialized the repository and committed the research files and README"
+      },
+      {
+        "name": "GitHub",
+        "status": "applied",
+        "application": "Published the repository and its research documents"
+      },
+      {
         "name": "QGIS",
         "status": "future",
         "application": "Spatial analysis and cartography"
@@ -104,9 +134,34 @@ window.GrahamProjectSkills = [
         "application": "Publishing interactive outputs"
       },
       {
-        "name": "Technical documentation",
+        "name": "Jupyter Notebook",
         "status": "future",
-        "application": "Recording methodology, sources and limitations"
+        "application": "Documenting reproducible analysis workflows"
+      },
+      {
+        "name": "KoboToolbox",
+        "status": "future",
+        "application": "Building and testing the bilingual farmer assessment form"
+      },
+      {
+        "name": "XLSForm",
+        "status": "future",
+        "application": "Defining bilingual questions, skip logic and constraints"
+      },
+      {
+        "name": "Looker Studio",
+        "status": "future",
+        "application": "Building an interactive dashboard"
+      },
+      {
+        "name": "Survey design",
+        "status": "future",
+        "application": "Developing the bilingual farmer assessment questionnaire"
+      },
+      {
+        "name": "Data quality assurance",
+        "status": "future",
+        "application": "Defining validation rules and checking synthetic survey records"
       }
     ]
   },
