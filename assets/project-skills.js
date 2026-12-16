@@ -32,26 +32,71 @@ const appliedProjectSkills = {
     ]
   ],
   "telecommunications": [
-    [
-      "QGIS",
-      "Imported and organized fiber-optic CAD features into GIS layers",
-      true
-    ],
-    [
-      "CAD-to-GIS / DXF",
-      "Converted legacy DWG drawings to DXF for GIS import",
-      true
-    ],
-    [
-      "Spatial data management",
-      "Structured cables, poles and network connection layers",
-      true
-    ],
-    [
-      "Infrastructure asset mapping",
-      "Organized spatial features for fiber-optic network inventory",
-      true
-    ]
+      [
+          "QGIS",
+          "Integrated and styled point, line and polygon infrastructure layers in a regional pilot",
+          true
+      ],
+      [
+          "CAD-to-GIS / DXF",
+          "Converted DWG engineering drawings to ASCII DXF for GIS import",
+          true
+      ],
+      [
+          "GeoPackage & spatial data management",
+          "Consolidated the pilot boundary, assets and associated source attributes in a structured database",
+          true
+      ],
+      [
+          "Spatial data QA/QC",
+          "Used expressions and spatial checks to test for missing attributes, duplicate IDs, geometry issues and out-of-scope records",
+          true
+      ],
+      [
+          "Coordinate reference systems",
+          "Verified common projected CRS for map layers and meter-based measurement",
+          false
+      ],
+      [
+          "Spatial extraction & geometric predicates",
+          "Isolated in-scope pole and equipment features while retaining source records",
+          false
+      ],
+      [
+          "Attribute schema & traceability",
+          "Reviewed standardized asset identifiers, classifications, CAD handles and source fields",
+          false
+      ],
+      [
+          "GIS expression writing",
+          "Applied conditional, aggregate and geometry expressions for integrity and completeness checks",
+          false
+      ],
+      [
+          "Grouped statistical analysis",
+          "Summarized asset classes and cable lengths using Statistics by Categories",
+          false
+      ],
+      [
+          "Linear measurement",
+          "Validated stored geometry lengths against calculated planar lengths",
+          false
+      ],
+      [
+          "Geometry validation",
+          "Checked null/empty and invalid geometries and identical geometry representations",
+          false
+      ],
+      [
+          "Infrastructure asset mapping & cartography",
+          "Designed an A3 categorized label-free infrastructure inventory map and legend",
+          false
+      ],
+      [
+          "Technical documentation",
+          "Recorded inventory metrics, quality results and the source map for the technical case study",
+          false
+      ]
   ],
   "hka": [
     [

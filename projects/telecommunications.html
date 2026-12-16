@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Migration of legacy CAD engineering drawings into structured GIS asset layers for fiber-optic infrastructure, with standardized data management, validation and operational planning.">
+  <meta name="description" content="Phase 1 GIS telecommunications asset inventory: CAD migration, 338 mapped infrastructure features, 12.11 km of mapped cable, and documented spatial and attribute QA/QC.">
   <meta name="theme-color" content="#fcfcfa">
   <title>Fiber-Optic Network Mapping &amp; Asset Management | Graham Meridian</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -31,45 +31,45 @@
     <main id="main">
       <article class="case-study">
         <a class="back" href="../index.html">← All projects</a>
-        <p class="section-label">Project 02 / In development</p>
+        <p class="section-label">Project 02 / Phase 1 completed</p>
         <h1>Fiber-Optic Network Mapping &amp; Geospatial Asset Management.</h1>
-        <p class="lead">San Juan del Sur, Nicaragua · Telecommunications &amp; infrastructure</p>
+        <p class="lead">Regional pilot, Nicaragua · Telecommunications &amp; infrastructure · December 2026</p>
         <figure>
-          <img class="case-map" src="../assets/maps/telecommunications.png" width="517" height="198" alt="Illustrative project thumbnail, not actual GIS results">
-          <figcaption>Illustrative thumbnail — replace with verified GIS output when available.</figcaption>
+          <a href="../assets/maps/telecommunications.png"><img class="case-map" src="../assets/maps/telecommunications.png" width="2048" height="1448" alt="FTTH pilot infrastructure inventory map with categorized poles, cables and equipment, inventory totals and data quality note"></a>
+          <figcaption>Original QGIS map. No specific place names are displayed; asset locations are not independently field verified.</figcaption>
         </figure>
         <div class="prose">
           <h2>Overview</h2>
-          <p>Migration of legacy CAD engineering drawings into structured GIS asset layers for fiber-optic infrastructure, with standardized data management, validation and operational planning.</p>
-          <h2>Current progress</h2>
-          <p>CAD-to-GIS import and layer organization are underway. The next milestone is a validated, standardized asset inventory.</p>
+          <p>Converted telecommunications engineering drawings into a structured GIS asset inventory for a documented regional pilot. The project demonstrates CAD-to-GIS migration, infrastructure classification, database organization, spatial processing and evidence-based quality assessment.</p>
+          <h2>Key results</h2>
+          <ul>
+            <li><strong>338</strong> mapped infrastructure features: 193 poles, 111 distribution equipment records and 34 fiber cable segments.</li>
+            <li><strong>12.11 km</strong> cumulative mapped cable length derived from GIS geometries.</li>
+            <li>100% asset ID completeness and within-layer uniqueness across the assessed infrastructure layers; no missing fiber or equipment type classifications.</li>
+            <li>Two out-of-scope equipment records identified, excluded from the pilot analysis and preserved in the source inventory.</li>
+          </ul>
           <h2>Methodology &amp; scope</h2>
           <ul>
-              <li>Convert DWG drawings to DXF and import into QGIS with appropriate spatial alignment.</li>
-              <li>Organize fiber cables, poles, nodes and distribution layers; design attribute schemas.</li>
-              <li>Validate geometries, attributes, network topology and connectivity.</li>
-              <li>Develop service-area, expansion and maintenance planning maps using authorized data.</li>
+            <li>Converted DWG engineering drawings to DXF and organized the infrastructure layers in QGIS.</li>
+            <li>Verified a common projected CRS, delineated the pilot boundary and consolidated the data into a GeoPackage.</li>
+            <li>Applied spatial extraction, attribute expressions and grouped statistics to quantify and assess asset records.</li>
+            <li>Checked missing or duplicate IDs, data completeness, geometry validity, identical geometry representations and stored length consistency.</li>
+            <li>Designed a label-free professional inventory map showing the asset categories and aggregate inventory metrics.</li>
           </ul>
-          <h2>Target deliverables</h2>
-          <p class="skill-note">Planned final outputs; publication and completion are tracked separately.</p>
+          <h2>Deliverables</h2>
           <ul>
-              <li>Unified FTTH master map and standardized geospatial asset inventory</li>
-              <li>Fiber cable, pole, node and distribution layers</li>
-              <li>Network topology and connectivity assessment</li>
-              <li>Data quality assessment report</li>
-              <li>Service-area and expansion planning maps</li>
-              <li>Documented CAD-to-GIS migration workflow</li>
+            <li><a href="../assets/maps/telecommunications.png">Infrastructure &amp; asset inventory map (PNG) ↗</a></li>
+            <li><a href="../assets/reports/ftth-infrastructure-technical-report.pdf">Technical report (PDF) ↗</a></li>
           </ul>
           <h2>Technical skills</h2>
           <div class="applied-skills" data-applied-skills="telecommunications"></div>
           <noscript><p class="skill-note">Enable JavaScript to view applied skills.</p></noscript>
+          <h2>Commercial applications</h2>
+          <p>A traceable GIS inventory can support infrastructure data migration, asset register maintenance, engineering review, operational planning and targeted field verification. The workflow is transferable to telecommunications, utility and infrastructure GIS teams.</p>
           <h2>Limitations &amp; responsible use</h2>
-          <p>Public examples will use only authorized, appropriately anonymized or synthetic network information. Proprietary network data and sensitive asset locations must remain private.</p>
-          <h2>Applications</h2>
-          <p>Telecommunications providers, utilities, engineering consultancies and enterprise GIS teams.</p>
-          <h2>Results &amp; resources</h2>
-          <p class="muted">Verified findings, maps, source citations, reports and code links will be published here as they become available.</p>
-          <!-- Proposed public project repository: ftth-network-gis. Add links only after publication. -->
+          <p>The pilot boundary represents the extent of available engineering documentation, not actual service coverage. The mapped cable length is not a verified installed quantity. Geographic accuracy, operational status and network connectivity have not been independently field verified. Proprietary drawings, asset identifiers, coordinate datasets and GIS databases are not distributed.</p>
+          <h2>Sources</h2>
+          <p>Supplied telecommunications engineering drawings and documented QGIS pilot results, December 2026. Basemap: © OpenStreetMap contributors, © CARTO. See the <a href="../assets/reports/ftth-infrastructure-technical-report.pdf">technical report</a> for results, methodology and detailed limitations.</p>
         </div>
       </article>
     </main>
