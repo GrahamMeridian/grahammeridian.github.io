@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A regional geographic proximity assessment of selected Joint Commission International-accredited hospital locations across Central America using 50- and 100-mile distance zones.">
+  <meta name="theme-color" content="#fcfcfa">
+  <title>Regional Healthcare Accessibility Analysis | Graham Meridian</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/project-skills.css">
+  <script defer src="../assets/project-skills.js"></script>
+
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="header">
+      <a class="brand" href="../index.html" aria-label="Graham Meridian home">
+        <img class="brand-logo" src="../assets/logo.svg" width="52" height="52" alt="">
+        <span class="wordmark">Graham Meridian</span>
+      </a>
+      <nav aria-label="Main navigation">
+          <a href="../about.html">About</a>
+          <a href="../index.html">Projects</a>
+
+          <a href="../contact.html">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="case-study">
+        <a class="back" href="../index.html">← All projects</a>
+        <p class="section-label">Project 05 / Completed study</p>
+        <h1>Geographic Accessibility of Internationally Accredited Healthcare Facilities.</h1>
+        <p class="lead">Central America · Healthcare geography · October 2026</p>
+        <figure>
+          <img class="case-map" src="../assets/maps/healthcare.png" width="1800" height="1391" alt="Regional map of five selected hospitals, with 50- and 100-mile geodesic distance zones around Managua, San José and Panama City">
+          <figcaption>Original QGIS map. Facility designations were checked on 12 October 2026; not a current accreditation directory.</figcaption>
+        </figure>
+        <div class="prose">
+          <h2>Overview</h2>
+          <p>Mapped five selected Joint Commission International-accredited hospital sites across six Central American study countries to support exploratory healthcare facility and recruitment planning. The analysis assessed geographic proximity, not road travel time.</p>
+          <h2>Key findings</h2>
+          <ul>
+            <li>Five unique hospital sites represented by seven accreditation or program-certification records.</li>
+            <li>Three metropolitan clusters: Managua (1), the San José area (2) and Panama City (2).</li>
+            <li>Two geodesic distance thresholds: 50 and 100 miles, dissolved separately to account for overlapping zones.</li>
+          </ul>
+          <h2>Methodology &amp; scope</h2>
+          <ul>
+            <li>Researched JCI directory records on 12 October 2026 and compiled facility coordinates and a source workbook.</li>
+            <li>Grouped designation records by unique facility identifier to avoid double counting.</li>
+            <li>Imported WGS 84 points into QGIS 3.40.11, generated geodesic circles with Shape Tools and dissolved overlaps by radius.</li>
+            <li>Used Natural Earth country boundaries and selected cities for geographic context.</li>
+          </ul>
+          <h2>Final deliverables</h2>
+          <ul>
+            <li><a href="../assets/maps/healthcare.png">Full-resolution regional proximity map ↗</a></li>
+            <li><a href="../assets/reports/healthcare-accessibility-report.pdf">Download technical report (PDF) ↗</a></li>
+            <li>Supporting facility inventory and research workbook retained as project documentation.</li>
+          </ul>
+          <h2>Technical skills</h2>
+          <div class="applied-skills" data-applied-skills="healthcare"></div>
+          <noscript><p class="skill-note">Enable JavaScript to view applied skills.</p></noscript>
+          <h2>Limitations &amp; responsible use</h2>
+          <p>Geodesic distance is an initial screening measure, not actual travel time, population coverage or access across borders. Five selected sites were checked on 12 October 2026; additional campuses were not assessed, and designation status may change. Neither facility accreditation nor proximity establishes individual clinician eligibility.</p>
+          <h2>Applications</h2>
+          <p>Healthcare site and market research, exploratory recruitment planning, international development and public health GIS.</p>
+          <h2>Results &amp; resources</h2>
+          <p>Sources: JCI international directory (checked 12 October 2026), Google Maps (coordinates), Natural Earth (boundaries and cities) and the project research workbook. See the <a href="../assets/reports/healthcare-accessibility-report.pdf">technical report</a> for details, individual contribution and limitations.</p>
+        </div>
+      </article>
+    </main>
+    <footer class="footer">
+      <span>Isaac Graham / GIS portfolio</span>
+      <a href="https://github.com/GrahamMeridian">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+</body>
+</html>
