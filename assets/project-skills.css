@@ -4,6 +4,15 @@
 .skill-tags li { color: var(--grey, #626662); border: 1px solid var(--rule, #dadcd8); padding: 3px 7px; font-size: 12px; line-height: 1.35; }
 .skills-pending { color: var(--grey, #626662); font-size: 12px; }
 .map.actual-map { object-fit: contain; background: #fff; }
+/* Editorial crops for completed map projects; full-resolution maps stay on case-study pages. */
+.map-preview { display: block; position: relative; overflow: hidden; background: #f0f0ed; }
+.map-preview img { position: absolute; top: 0; left: var(--crop-left); width: var(--crop-width); max-width: none; height: auto; transform: translateY(var(--crop-top)); filter: saturate(1.4) contrast(1.08); }
+.map-preview--telecom { --crop-width: 192%; --crop-left: -28%; --crop-top: -52.1%; }
+.map-preview--healthcare { --crop-width: 176.5%; --crop-left: -70%; --crop-top: -56.8%; }
+@media (max-width: 760px) {
+  .map-preview--telecom { --crop-width: 215%; --crop-left: -42%; }
+  .map-preview--healthcare { --crop-width: 206%; --crop-left: -100%; }
+}
 .applied-list { margin: 0; border-top: 1px solid var(--rule, #dadcd8); }
 .applied-list > div { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 2fr); gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--rule, #dadcd8); }
 .applied-list dt { font-weight: 600; font-size: 14px; line-height: 1.5; }
