@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent GIS project mapping surf locations and coastal road access around San Juan del Sur, Nicaragua.">
+  <meta name="theme-color" content="#fcfcfa">
+  <title>San Juan del Sur Surf Atlas | Graham Meridian</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/project-skills.css">
+  <script defer src="../assets/project-skills.js"></script>
+
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="header">
+      <a class="brand" href="../index.html" aria-label="Graham Meridian home">
+        <img class="brand-logo" src="../assets/logo.svg" width="52" height="52" alt="">
+        <span class="wordmark">Graham Meridian</span>
+      </a>
+      <nav aria-label="Main navigation">
+          <a href="../about.html">About</a>
+          <a href="../index.html">Projects</a>
+
+          <a href="../contact.html">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="case-study">
+        <a class="back" href="../index.html">← All projects</a>
+        <p class="section-label">Project 06 / In development</p>
+        <h1>San Juan del Sur Surf Atlas.</h1>
+        <p class="lead">San Juan del Sur, Nicaragua · Interactive cartography &amp; coastal accessibility</p>
+        <figure>
+          <img class="case-map" src="../assets/maps/surf-atlas.png" width="1034" height="396" alt="Six approximate surf locations and categorized coastal roads, rotated to fit a wide thumbnail">
+          <figcaption>Preliminary visualization of the prepared datasets, rotated for composition. Coral markers represent approximate surf locations; gold lines represent curated coastal-highway features. Road data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Not for navigation.</figcaption>
+        </figure>
+        <div class="prose">
+          <h2>Overview</h2>
+          <p>An independent GIS project exploring how an interactive coastal atlas can communicate surf locations and road access across the Pacific coastline surrounding San Juan del Sur.</p>
+          <h2>Current progress</h2>
+          <ul>
+            <li>Prepared six surf-location point records: Playa Maderas, El Remanso, Playa Hermosa, Playa El Yankee, Playa El Coco and Playa Escameca.</li>
+            <li>Curated 468 coastal-road line features, categorized as major, local or coastal-highway features.</li>
+            <li>Prepared browser-ready GeoJSON layers in geographic coordinates and recorded source and verification information for the surf sites.</li>
+          </ul>
+          <h2>Methodology &amp; scope</h2>
+          <p>The atlas integrates point-based surf information with a selected road network. The preliminary attributes include break type, wave direction, indicative skill level, access notes, source URLs and location-verification status. Road features retain source identifiers and map classifications.</p>
+          <h2>Next milestone · Interactive web mapping</h2>
+          <p>Build a Leaflet-based web map using HTML, CSS and JavaScript. Planned features include selectable surf markers with information popups, styled road layers and a map legend. Validate coordinates, source attribution, usability and access notes before publishing the interactive atlas.</p>
+          <h2>Target deliverables</h2>
+          <p class="skill-note">Planned final outputs; the interactive map is not yet published.</p>
+          <ul>
+            <li>Interactive surf atlas with categorized road layers</li>
+            <li>Surf-location and coastal-road datasets</li>
+            <li>Terrain or relief context with documented source and extent</li>
+            <li>Technical documentation, source register and limitations</li>
+          </ul>
+          <h2>Technical skills</h2>
+          <div class="applied-skills" data-applied-skills="surf-atlas"></div>
+          <noscript><p class="skill-note">Enable JavaScript to view applied skills.</p></noscript>
+          <h2>Limitations &amp; responsible use</h2>
+          <p>All surf positions are approximate or pending verification. Road coverage and access information are preliminary; selected coastal-highway segments are not a continuous routing network. This atlas is a GIS demonstration, not navigation, road-condition or surf-safety advice. Verify local conditions, access and safety independently.</p>
+          <h2>Results &amp; resources</h2>
+          <p><a href="https://github.com/GrahamMeridian/grahammeridian.github.io/tree/main/projects/surf-atlas">Explore the project files and workflow notes ↗</a>. The initial data-preparation checkpoint is available; the interactive web map will be added as development proceeds.</p>
+        </div>
+      </article>
+    </main>
+    <footer class="footer">
+      <span>Isaac Graham / GIS portfolio</span>
+      <a href="https://github.com/GrahamMeridian">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -125,6 +125,12 @@ const appliedProjectSkills = {
       false
     ]
   ],
+  "surf-atlas": [
+    ["QGIS", "Prepared and curated coastal road and surf-location layers", true],
+    ["GeoJSON", "Exported point and line datasets for browser-based mapping", true],
+    ["Spatial data QA/QC", "Reviewed feature counts, geometry types and location verification status", true],
+    ["Spatial data management", "Organized surf attributes and categorized coastal roads", true]
+  ],
   "coastal": [],
   "healthcare": [
     [
