@@ -126,10 +126,18 @@ const appliedProjectSkills = {
     ]
   ],
   "surf-atlas": [
+ 
+"surf-atlas": [
     ["QGIS", "Prepared and curated coastal road and surf-location layers", true],
-    ["GeoJSON", "Exported point and line datasets for browser-based mapping", true],
-    ["Spatial data QA/QC", "Reviewed feature counts, geometry types and location verification status", true],
-    ["Spatial data management", "Organized surf attributes and categorized coastal roads", true]
+    ["Leaflet.js", "Developed an interactive web mapping application", true],
+    ["JavaScript", "Implemented dynamic filtering, asynchronous data loading and map interactions", true],
+    ["GeoJSON", "Integrated spatial point and line datasets", true],
+    ["HTML & CSS", "Developed and styled a responsive web interface", true],
+    ["GitHub Pages", "Published a publicly accessible geospatial application", true],
+    ["Spatial data QA/QC", "Validated feature counts, geometry types and spatial attributes", true],
+    ["Cartographic design", "Designed custom terrain, symbology and geographic labels", true]
+],
+
   ],
   "coastal": [],
   "healthcare": [
