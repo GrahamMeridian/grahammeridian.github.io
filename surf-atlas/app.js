@@ -150,12 +150,21 @@ layer.bindTooltip(label, {
 
 
     }).addTo(map);
-// Frame the surf study area on initial load
-map.fitBounds(surfLayer.getBounds(), {
-    paddingTopLeft: [100, 45],
-    paddingBottomRight: [45, 45],
-    maxZoom: 13
-});
+// Retain the full extent even when the visible surf features are filtered.
+const studyBounds = surfLayer.getBounds();
+const mobileScreen = window.matchMedia('(max-width: 600px)');
+
+function fitSurfView(bounds = studyBounds) {
+    if (!bounds.isValid()) return;
+    map.fitBounds(bounds, {
+        paddingTopLeft: mobileScreen.matches ? [24, 48] : [100, 45],
+        paddingBottomRight: [24, 40],
+        maxZoom: 13,
+        animate: false
+    });
+}
+
+fitSurfView();
 
 // Keep panning within the terrain coverage
 map.setMaxBounds(reliefBounds);
@@ -228,6 +237,7 @@ skillFilter.onAdd = function() {
 
     const count = document.createElement('div');
     count.className = 'beach-count';
+    count.setAttribute('role', 'status');
     count.textContent = `${surfLocations.features.length} beaches`;
     container.appendChild(count);
 
@@ -251,6 +261,9 @@ skillFilter.onAdd = function() {
 
         count.textContent =
             `${filtered.length} of ${surfLocations.features.length} beaches`;
+
+        // Reframe the filtered beaches; All levels restores the original extent.
+        fitSurfView(selected === 'all' ? studyBounds : surfLayer.getBounds());
     });
 
     L.DomEvent.disableClickPropagation(container);
@@ -265,9 +278,6 @@ skillFilter.addTo(map);
 const filterElement = skillFilter.getContainer();
 const desktopParent = filterElement.parentElement;
 const mobileHost = document.getElementById('mobile-filter-host');
-const mobileScreen = window.matchMedia('(max-width: 600px)');
-const studyBounds = surfLayer.getBounds();
-
 function positionFilter() {
 
     if (mobileScreen.matches) {
@@ -279,12 +289,7 @@ function positionFilter() {
     requestAnimationFrame(() => {
         map.invalidateSize();
 
-        map.fitBounds(studyBounds, {
-            paddingTopLeft: mobileScreen.matches
-                ? [24, 48] : [100, 45],
-            paddingBottomRight: [24, 40],
-            maxZoom: 13
-        });
+        fitSurfView(surfLayer.getBounds().isValid() ? surfLayer.getBounds() : studyBounds);
     });
 }
 
