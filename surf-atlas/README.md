@@ -11,6 +11,13 @@ Developed as part of the Graham Meridian GIS portfolio,
 the project demonstrates the integration of desktop GIS,
 cartographic design and interactive web mapping.
 
+## Published deliverables
+
+- [Interactive Surf Atlas](https://grahammeridian.github.io/surf-atlas/)
+- [Map 01 — A3 static PDF](../assets/Surf%20Atlas%20-%20Map%2001.pdf)
+
+The static map was produced in QGIS with matching cartographic symbology, beach callouts, a legend, scale bar, north arrow and source attribution.
+
 ## Features
 
 - Custom shaded-relief basemap
